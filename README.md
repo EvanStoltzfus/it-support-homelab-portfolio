@@ -1,4 +1,4 @@
-IT Support & Home Lab Portfolio
+# IT Support & Home Lab Portfolio
 
 Hands-on documentation of identity administration, ticketing workflows, and cross-platform troubleshooting. Built to demonstrate practical Tier 1/Tier 2 support skills with reproducible configs, scripts, and verification screenshots.
 
@@ -17,9 +17,9 @@ Hands-on documentation of identity administration, ticketing workflows, and cros
   - Automated bulk user provisioning with a PowerShell script importing from CSV (`scripts/bulk-user-import.ps1`).
   - Configured account unlock workflows and Group Policy Objects (GPOs) alongside Microsoft Entra ID Applied Skills labs.
 - **Screenshots:**
-  - (<img width="750" height="524" alt="Screenshot 2026-12-18 at 2 51 06 PM" src="https://github.com/user-attachments/assets/49c9f5eb-e380-4a64-b26e-8631f02f9b87"
-  - (<img width="1109" height="623" alt="Screenshot 2026-12-18 at 2 47 13 PM" src="https://github.com/user-attachments/assets/971de854-83b8-4e63-a102-b57436b87ee8" />
-screenshots/ps-bulk-import.png)
+  - <img width="750" height="524" alt="Screenshot 2026-12-18 at 2 51 06 PM" src="https://github.com/user-attachments/assets/aa40643e-2ccd-4ead-ac74-70f0cad40e9f" />
+  - <img width="1109" height="623" alt="Screenshot 2026-12-18 at 2 47 13 PM" src="https://github.com/user-attachments/assets/fe910967-2e43-42f9-b7ba-3b99fd93ac64" />
+
 
 ---
 
