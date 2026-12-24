@@ -30,8 +30,7 @@ Hands-on documentation of identity administration, ticketing workflows, and cros
   - Documented 5 worked tickets demonstrating clean Tier 2 escalation hygiene (impact, steps tried, logs gathered, root cause hypothesis).
   - Authored 2 end-user Knowledge Base (KB) articles to deflect repetitive tickets.
 - **Screenshots:**
-  - `![JSM Queues and SLAs](screenshots/jsm-queues-sla.png)`
-  - `![Worked Ticket Escalation](screenshots/jsm-ticket-example.png)`
+  - <img width="1440" height="688" alt="Screenshot 2026-12-24 at 10 46 38 AM" src="https://github.com/user-attachments/assets/353c957e-c1dc-4dff-825d-704922289dfc" />
 
 ---
 
