@@ -17,10 +17,10 @@ Hands-on documentation of identity administration, ticketing workflows, and cros
   - Automated bulk user provisioning with a PowerShell script importing from CSV (`scripts/bulk-user-import.ps1`).
   - Configured account unlock workflows and Group Policy Objects (GPOs) alongside Microsoft Entra ID Applied Skills labs.
 - **Screenshots:**
-  - `![OU Structure](<img width="750" height="524" alt="Screenshot 2026-12-18 at 2 51 06 PM" src="https://github.com/user-attachments/assets/49c9f5eb-e380-4a64-b26e-8631f02f9b87" />
-screenshots/ad-ou-structure.png)`
-  - `![PowerShell Import Output](<img width="1109" height="623" alt="Screenshot 2026-12-18 at 2 47 13 PM" src="https://github.com/user-attachments/assets/971de854-83b8-4e63-a102-b57436b87ee8" />
-screenshots/ps-bulk-import.png)`
+  - ![OU Structure](<img width="750" height="524" alt="Screenshot 2026-12-18 at 2 51 06 PM" src="https://github.com/user-attachments/assets/49c9f5eb-e380-4a64-b26e-8631f02f9b87" />
+screenshots/ad-ou-structure.png)
+  - ![PowerShell Import Output](<img width="1109" height="623" alt="Screenshot 2026-12-18 at 2 47 13 PM" src="https://github.com/user-attachments/assets/971de854-83b8-4e63-a102-b57436b87ee8" />
+screenshots/ps-bulk-import.png)
 
 ---
 
